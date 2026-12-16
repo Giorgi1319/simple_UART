@@ -1,0 +1,94 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Giorgi/Desktop/ASIC/UART
+vUART_RX
+!s110 1797454608
+!i10b 1
+!s100 WQVZD`O_<efGQX@I@d9`^1
+IW1[L7?E<VB7:g5YNE;0Aa0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1797453074
+8UART_RX.v
+FUART_RX.v
+L0 1
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1797454608.000000
+!s107 UART_TX_tb.v|UART_RX.v|
+!s90 -reportprogress|300|UART_RX.v|UART_TX_tb.v|
+!i113 1
+Z3 tCvgOpt 0
+n@u@a@r@t_@r@x
+vUART_RX_tb
+!s110 1797454997
+!i10b 1
+!s100 hm^4nMk3OZN72;_1U<]272
+I5K?h]PX]PzMgSZYgWTYoN1
+R1
+R0
+w1797454997
+8UART_RX_tb.v
+FUART_RX_tb.v
+L0 2
+R2
+r1
+!s85 0
+31
+!s108 1797454997.000000
+!s107 UART_RX_tb.v|
+!s90 UART_RX_tb.v|
+!i113 1
+R3
+n@u@a@r@t_@r@x_tb
+vUART_TX
+Z4 !s110 1797454908
+!i10b 1
+!s100 ?88_4;W@?6Hd0Gk91k?_83
+I[D7E1U<0;SQKiCznHGnj41
+R1
+R0
+w1796935110
+8UART_TX.v
+FUART_TX.v
+L0 1
+R2
+r1
+!s85 0
+31
+Z5 !s108 1797454908.000000
+Z6 !s107 UART_TX_tb.v|UART_TX.v|
+Z7 !s90 -reportprogress|300|UART_TX.v|UART_TX_tb.v|
+!i113 1
+R3
+n@u@a@r@t_@t@x
+vUART_TX_tb
+R4
+!i10b 1
+!s100 A`FgJaYA42CB=3X56OWDB1
+I^eP`afcIbVA>WiNUf_TUa0
+R1
+R0
+w1796936279
+8UART_TX_tb.v
+FUART_TX_tb.v
+L0 2
+R2
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R3
+n@u@a@r@t_@t@x_tb
